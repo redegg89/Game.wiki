@@ -20,4 +20,4 @@ Does the same thing as `SetSpeed()`, but for your jump height
 
 ## SetGravity
 
-Does the same thing as `SetJumpHeight`, but for gravity. Make sure it's negative, or you'll fly away!
+Does the same thing as `SetJumpHeight()`, but for gravity. Make sure it's negative, or you'll fly away!
