@@ -2,9 +2,11 @@
 
 Every line of text is contained in a not-so-special DLL which functions as a variable loader, pretty much. I then build this DLL and reference it in scripts.
 
-## How Do I Edit It
+## How Do I Edit It?
 
 The source can be found [here](https://github.com/redegg89/Game/tree/master/Localization/lang). Just modify what's in quotes based off what's already there or the variable name and you're good! Now all you have to do is run `make` and put that file inside [Game]_Data/Managed and replace the one that's already there.
+
+**For Advanced Users:** You may want to run `dotnet build` instead, since the makefile dumbs-down a lot of things.
 
 ## Is There Language Selection?
 
