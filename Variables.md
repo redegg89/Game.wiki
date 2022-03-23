@@ -1,4 +1,4 @@
-#Global Variables
+# Global Variables
 ## GlobalTimer
 A variable that increments by 1 every frame since the game started
 
